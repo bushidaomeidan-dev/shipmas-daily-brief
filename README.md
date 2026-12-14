@@ -18,6 +18,8 @@ so the same script can execute unchanged in a sandbox/agent-cloud environment.
 - Day 0 (Dec 10): repository and deployment pipeline.
 - Day 1 (Dec 13): first real brief — market line + 5 sourced headlines, EN/中文,
   archive structure, feedback via GitHub issues.
+- Day 2 (Dec 14): second daily brief archived at briefs/2026-12-14.html;
+  EN draft by Gemini (free tier), figures and sources QC-checked before publishing.
 
 ## Prior work disclosure
 
