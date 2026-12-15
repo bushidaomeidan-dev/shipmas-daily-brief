@@ -9,29 +9,61 @@ h2{font-size:1.15rem;letter-spacing:.04em;text-transform:uppercase}
 .market{font-size:1.08rem}.src{font-size:.85rem;color:#6b6257}
 article{margin:0 0 1.4rem}article h3{margin:0 0 .2rem;font-size:1.05rem}
 article p{margin:.15rem 0}a{color:#8a3324}footer{color:#6b6257;font-size:.85rem}
+.lang-toggle{margin:.75rem 0 0}.lang-toggle button{font:inherit;font-size:.9rem;padding:.2rem .7rem;
+margin-right:.4rem;border:1px solid #1c1a17;border-radius:999px;background:transparent;cursor:pointer;color:#1c1a17}
+.lang-toggle button[aria-pressed="true"]{background:#1c1a17;color:#faf7f2}
+body[data-show="en"] [data-lang="zh"],body[data-show="zh"] [data-lang="en"]{display:none}
+.fresh{font-size:.9rem;color:#6b6257;margin:.35rem 0 0}
+.stale{display:none;border:1px solid #8a3324;color:#8a3324;border-radius:.5rem;padding:.6rem .9rem;margin:1rem 0 0}
+body.is-stale .stale{display:block}
+details.sample{margin:1rem 0}details.sample img{max-width:100%;border:1px solid #d8d0c4;border-radius:.5rem}
 </style></head>
-<body><main>
+<body data-brief-date="2026-12-14"><main>
 <h1>Daily Brief</h1>
-<p class="sub">One page a day — headlines with sources, one market line, EN/中文.</p>
+<p class="sub"><span data-lang="en">One page a day — headlines with sources, one market line.</span><span data-lang="zh">每日一页——带来源的头条，加一句市场。</span></p>
 <p class="sub">Monday, December 14, 2026 · 2026年12月14日，星期一 · Day 2 of Merry Shipmas (Dec 13–20, 2026)</p>
+<p class="fresh"><span data-lang="en">This edition: 2026-12-14, published around 10:30 CST (UTC+8). Next brief: December 15, around 10:30 CST.</span><span data-lang="zh">本期：2026-12-14，约北京时间 10:30 发布。下一期：12月15日 10:30 左右更新。</span></p>
+<div class="lang-toggle" role="group" aria-label="Language"><span class="src"><span data-lang="en">Language (highlighted = now showing):</span><span data-lang="zh">语言（高亮 = 当前显示）：</span></span> 
+<button type="button" data-set-lang="en" aria-pressed="false">EN</button><button type="button" data-set-lang="zh" aria-pressed="false">中文</button><button type="button" data-set-lang="both" aria-pressed="false">EN+中文</button>
+</div>
+<div class="stale"><span data-lang="en">You are viewing the 2026-12-14 edition. If today is later, the new brief is due around 10:30 CST — refresh after that.</span><span data-lang="zh">你正在看 2026-12-14 这一期。如果今天已是之后日期，新一期约在北京时间 10:30 更新，届时刷新即可。</span></div>
 <div class="rule"></div>
-<h2>Market in one line / 市场一句话</h2>
-<p class="market">A-shares opened higher on Monday: Shanghai Composite +0.03% to 3,630.06, Shenzhen Component +0.65% to 10,753.41, ChiNext +0.70% to 2,333.09.</p>
-<p class="market">周一A股三大股指集体高开：上证综指涨0.03%至3630.06点，深证成指涨0.65%至10753.41点，创业板指涨0.70%至2333.09点。</p>
+<h2><span data-lang="en">Market in one line</span><span data-lang="zh">市场一句话</span></h2>
+<p class="market" data-lang="en">A-shares opened higher on Monday: Shanghai Composite +0.03% to 3,630.06, Shenzhen Component +0.65% to 10,753.41, ChiNext +0.70% to 2,333.09.</p>
+<p class="market" data-lang="zh">周一A股三大股指集体高开：上证综指涨0.03%至3630.06点，深证成指涨0.65%至10753.41点，创业板指涨0.70%至2333.09点。</p>
 <p class="src">Source / 来源：<a href="https://m.jrj.com.cn/madapter/stock/2026/12/14093059486799.shtml">金融界（开盘快讯；数字与中华网/澎湃、网易订阅双源一致）</a></p>
 <div class="rule"></div>
-<h2>Headlines / 今日头条</h2>
-<article><h3>Magnitude 5.8 earthquake hits Huining County, Baiyin, Gansu</h3><p><strong>甘肃白银市会宁县发生5.8级地震</strong></p><p>The quake struck at 05:13 on Dec 14 at a depth of 10 km, according to the China Earthquake Networks Center.</p><p>12月14日05时13分发生，震源深度10公里，中国地震台网正式测定。</p><p class="src">Source / 来源：<a href="https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkczzwm1733685.shtml">新华社（新华财经早报）</a></p></article>
-<article><h3>China phone shipments fall 30.7% in November to 20.903 million units</h3><p><strong>11月国内市场手机出货量2090.3万部，同比下降30.7%</strong></p><p>5G phones were 19.27 million units, down 30.2% year on year and 92.2% of the total, per CAICT.</p><p>其中5G手机1927.0万部，同比下降30.2%，占同期手机出货量的92.2%（中国信通院）。</p><p class="src">Source / 来源：<a href="https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkczzwm1733685.shtml">新华财经（新华财经早报）</a></p></article>
-<article><h3>Xinjiang Jimsar shale oil passes 7 million tonnes cumulative output</h3><p><strong>新疆吉木萨尔页岩油累计产油突破700万吨</strong></p><p>China&#x27;s first national-level continental shale oil demonstration zone has entered stable, scaled production.</p><p>我国首个国家级陆相页岩油示范区迈入稳定规模产出新阶段。</p><p class="src">Source / 来源：<a href="https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkczzwm1733685.shtml">央视新闻（新华财经早报）</a></p></article>
-<article><h3>QuantumCTek releases domestic quantum computing OS ez-Q OS</h3><p><strong>国盾量子正式发布国产量子计算操作系统ez-Q OS</strong></p><p>Released Dec 13 at the 2026 quantum technology and industry conference; the technology comes from the University of Science and Technology of China.</p><p>12月13日在2026量子科技和产业大会上发布，技术来源中国科学技术大学。</p><p class="src">Source / 来源：<a href="https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkczzwm1733685.shtml">证券时报（新华财经早报）</a></p></article>
-<article><h3>15,000 central relief items sent to Henan, Hubei and Hunan</h3><p><strong>1.5万件中央救灾物资调运河南、湖北、湖南</strong></p><p>Quilts, cotton coats and warmth kits were dispatched Dec 13 to support response to the low-temperature rain-snow-freeze event.</p><p>棉被、棉大衣、温暖包等12月13日调运，支持低温雨雪冰冻灾害处置。</p><p class="src">Source / 来源：<a href="https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkczzwm1733685.shtml">新华财经（新华财经早报）</a></p></article>
+<h2><span data-lang="en">Headlines</span><span data-lang="zh">今日头条</span></h2>
+<article><h3 data-lang="en">Magnitude 5.8 earthquake hits Huining County, Baiyin, Gansu</h3><p data-lang="zh"><strong>甘肃白银市会宁县发生5.8级地震</strong></p><p data-lang="en">The quake struck at 05:13 on Dec 14 at a depth of 10 km, according to the China Earthquake Networks Center.</p><p data-lang="zh">12月14日05时13分发生，震源深度10公里，中国地震台网正式测定。</p><p class="src">Source / 来源：<a href="https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkczzwm1733685.shtml">新华社（新华财经早报）</a></p></article>
+<article><h3 data-lang="en">China phone shipments fall 30.7% in November to 20.903 million units</h3><p data-lang="zh"><strong>11月国内市场手机出货量2090.3万部，同比下降30.7%</strong></p><p data-lang="en">5G phones were 19.27 million units, down 30.2% year on year and 92.2% of the total, per CAICT.</p><p data-lang="zh">其中5G手机1927.0万部，同比下降30.2%，占同期手机出货量的92.2%（中国信通院）。</p><p class="src">Source / 来源：<a href="https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkczzwm1733685.shtml">新华财经（新华财经早报）</a></p></article>
+<article><h3 data-lang="en">Xinjiang Jimsar shale oil passes 7 million tonnes cumulative output</h3><p data-lang="zh"><strong>新疆吉木萨尔页岩油累计产油突破700万吨</strong></p><p data-lang="en">China&#x27;s first national-level continental shale oil demonstration zone has entered stable, scaled production.</p><p data-lang="zh">我国首个国家级陆相页岩油示范区迈入稳定规模产出新阶段。</p><p class="src">Source / 来源：<a href="https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkczzwm1733685.shtml">央视新闻（新华财经早报）</a></p></article>
+<article><h3 data-lang="en">QuantumCTek releases domestic quantum computing OS ez-Q OS</h3><p data-lang="zh"><strong>国盾量子正式发布国产量子计算操作系统ez-Q OS</strong></p><p data-lang="en">Released Dec 13 at the 2026 quantum technology and industry conference; the technology comes from the University of Science and Technology of China.</p><p data-lang="zh">12月13日在2026量子科技和产业大会上发布，技术来源中国科学技术大学。</p><p class="src">Source / 来源：<a href="https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkczzwm1733685.shtml">证券时报（新华财经早报）</a></p></article>
+<article><h3 data-lang="en">15,000 central relief items sent to Henan, Hubei and Hunan</h3><p data-lang="zh"><strong>1.5万件中央救灾物资调运河南、湖北、湖南</strong></p><p data-lang="en">Quilts, cotton coats and warmth kits were dispatched Dec 13 to support response to the low-temperature rain-snow-freeze event.</p><p data-lang="zh">棉被、棉大衣、温暖包等12月13日调运，支持低温雨雪冰冻灾害处置。</p><p class="src">Source / 来源：<a href="https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkczzwm1733685.shtml">新华财经（新华财经早报）</a></p></article>
 <div class="rule"></div>
-<h2>Feedback / 反馈</h2>
-<p>Real feedback wanted: what's useless, what's missing, what's ugly.
+<h2><span data-lang="en">Feedback</span><span data-lang="zh">反馈</span></h2>
+<p data-lang="en">Real feedback wanted: what's useless, what's missing, what's ugly.
 <a href="https://github.com/bushidaomeidan-dev/shipmas-daily-brief/issues/new">Open a GitHub issue</a> — fixes ship daily during the event.</p>
-<p>请告诉我：哪块没用、缺什么、哪里丑。活动期间每天改。</p>
+<p data-lang="zh">请告诉我：哪块没用、缺什么、哪里丑。活动期间每天改。</p>
+<details class="sample"><summary><span data-lang="en">Preview not loading? See a sample brief</span><span data-lang="zh">预览打不开？看示例简报截图</span></summary>
+<p><img src="../sample-brief.png" alt="Sample Daily Brief page"></p></details>
 <p><a href="2026-12-14.html">Archive / 归档：2026-12-14</a></p>
-<footer>Generated by generate_brief.py from public headlines with source links; EN draft by Gemini (free tier), figures verified against sources before publishing. No full-text reprints.<br>
-由 generate_brief.py 基于公开快讯生成，英文初稿来自 Gemini（免费层），每条带回源链接，数字上版前已核出处，不全文转载。</footer>
-</main></body></html>
+<footer><span data-lang="en">Generated by generate_brief.py from public headlines with source links; EN draft by Gemini (free tier), figures verified against sources before publishing. No full-text reprints. The market line reports sourced figures only — it is not a ranking or a buy recommendation.</span><span data-lang="zh">由 generate_brief.py 基于公开快讯生成，英文初稿来自 Gemini（免费层），每条带回源链接，数字上版前已核出处，不全文转载。市场一句话只报告有出处的数据，不是排名，也不是买入建议。</span></footer>
+</main>
+<script>
+(function(){
+  var KEY="daily-brief-lang";
+  function apply(v){
+    if(v==="en"||v==="zh"){document.body.dataset.show=v;}else{delete document.body.dataset.show;v="both";}
+    document.querySelectorAll("[data-set-lang]").forEach(function(btn){
+      btn.setAttribute("aria-pressed", btn.dataset.setLang===v ? "true" : "false");});
+    try{localStorage.setItem(KEY,v);}catch(e){}
+  }
+  var saved=null; try{saved=localStorage.getItem(KEY);}catch(e){}
+  apply(saved || ((navigator.language||"").toLowerCase().indexOf("zh")===0 ? "zh" : "en"));
+  document.querySelectorAll("[data-set-lang]").forEach(function(btn){
+    btn.addEventListener("click",function(){apply(btn.dataset.setLang);});});
+  var today=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Shanghai",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+  if(today>document.body.dataset.briefDate){document.body.classList.add("is-stale");}
+})();
+</script>
+</body></html>
