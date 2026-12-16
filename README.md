@@ -22,7 +22,10 @@ so the same script can execute unchanged in a sandbox/agent-cloud environment.
   EN draft by Gemini (free tier), figures and sources QC-checked before publishing.
 - Day 3 (Dec 15): third daily brief at briefs/2026-12-15.html, plus the
   tester-feedback changes below (language toggle, freshness notice, sample
-  screenshot, computed weekday, why-it-matters lines).
+  screenshot, computed weekday, why-it-matters lines). Linked change marked
+  in the event app the same day (Given 2/2, Received 2/2, Linked 1/1).
+- Day 4 (Dec 16): fourth daily brief at briefs/2026-12-16.html; EN draft by
+  Gemini (free tier), figures and sources QC-checked before publishing.
 
 ## Prior work disclosure
 
