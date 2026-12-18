@@ -28,6 +28,8 @@ so the same script can execute unchanged in a sandbox/agent-cloud environment.
   Gemini (free tier), figures and sources QC-checked before publishing.
 - Day 5 (Dec 17): fifth daily brief at briefs/2026-12-17.html; EN draft by
   Gemini (free tier), figures and sources QC-checked before publishing.
+- Day 6 (Dec 18): sixth daily brief at briefs/2026-12-18.html; EN draft by
+  Gemini (free tier), figures and sources QC-checked before publishing.
 
 ## Prior work disclosure
 
